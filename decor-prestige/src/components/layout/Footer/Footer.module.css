@@ -1,6 +1,6 @@
 /* ============================================================
    FOOTER — ciemna, premium sekcja końcowa
-   footer-bg.png = gotowy ciemny obraz z napisem po prawej
+   footer-bg.webp = gotowy ciemny obraz z napisem po prawej
    Kolumny tekstowe zajmują lewą ~63% szerokości
    Prawa część pozostaje wolna — napis z obrazu musi być czytelny
    ============================================================ */
@@ -9,7 +9,7 @@
   position: relative;
   font-family: var(--font-body);
 
-  background-image: url('/footer-bg.png');
+  background-image: url('/footer-bg.webp');
   background-size: cover;
   background-position: center center;
   background-repeat: no-repeat;
@@ -241,7 +241,7 @@
 
 .bar {
   border-top: 1px solid rgba(245, 237, 224, 0.09);
-  /* NIE MA background — footer-bg.png widoczny przez cały footer */
+  /* NIE MA background — footer-bg.webp widoczny przez cały footer */
 }
 
 .barInner {

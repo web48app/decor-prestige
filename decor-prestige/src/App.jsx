@@ -37,6 +37,13 @@ import ProductsPage from './pages/ProductsPage/ProductsPage';
 /* ---- Strona realizacji ---- */
 import RealizacjePage from './pages/RealizacjePage/RealizacjePage';
 
+/* ---- Strona 404 ---- */
+import NotFoundPage from './pages/NotFoundPage/NotFoundPage';
+
+/* ---- SEO i statystyki ---- */
+import Seo from './components/seo/Seo';
+import { Analytics } from '@vercel/analytics/react';
+
 /* ---- UI globalne ---- */
 import ScrollToTop from './components/ui/ScrollToTop/ScrollToTop';
 
@@ -77,13 +84,16 @@ export default function App() {
   return (
     <>
       <RouteScrollTop />
+      <Seo />
       <Routes>
         <Route path="/"           element={<HomePage />} />
         <Route path="/kontakt"    element={<ContactPage />} />
         <Route path="/produkty"   element={<ProductsPage />} />
         <Route path="/realizacje" element={<RealizacjePage />} />
+        <Route path="*"           element={<NotFoundPage />} />
       </Routes>
       <ScrollToTop />
+      <Analytics />
     </>
   );
 }

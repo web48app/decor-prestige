@@ -1,6 +1,6 @@
 /* ============================================================
    PROCESS — Od pomiaru do gotowej dekoracji
-   Tło: process-bg.png + ivory overlay + kwiatek dekoracyjny
+   Tło: process-bg.webp + ivory overlay + kwiatek dekoracyjny
    Animacja: linia rysuje się od lewej, kroki pojawiają się sekwencyjnie
    ============================================================ */
 
@@ -9,7 +9,7 @@
   padding: 0;
   overflow: visible;
 
-  background-image: url('/process-bg.png');
+  background-image: url('/process-bg.webp');
   background-size: cover;
   background-position: left center;
   background-repeat: no-repeat;

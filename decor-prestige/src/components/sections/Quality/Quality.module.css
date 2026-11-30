@@ -1,6 +1,6 @@
 /* ============================================================
    QUALITY / DLACZEGO MY?
-   Tło: bg_pre_footer.png — ciemna elegancka tkanina
+   Tło: bg_pre_footer.webp — ciemna elegancka tkanina
    Układ: tekst (L) + animowana linia + USP (P)
    ============================================================ */
 
@@ -9,7 +9,7 @@
   padding: 0;
   overflow: hidden;
 
-  background-image: url('/bg_pre_footer.png');
+  background-image: url('/bg_pre_footer.webp');
   background-size: cover;
   background-position: center 30%;
   background-repeat: no-repeat;

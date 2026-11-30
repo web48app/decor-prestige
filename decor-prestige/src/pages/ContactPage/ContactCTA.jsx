@@ -28,7 +28,7 @@ export default function ContactCTA() {
       {/* Lewa: zdjęcie z gradientem fade w krem */}
       <div className={styles.ctaImageWrap} aria-hidden="true">
         <img
-          src="/footer_kontakt.png"
+          src="/footer_kontakt.webp"
           alt=""
           className={styles.ctaBgImage}
           loading="lazy"

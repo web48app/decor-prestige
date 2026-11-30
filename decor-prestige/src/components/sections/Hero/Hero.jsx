@@ -56,7 +56,11 @@ export default function Hero() {
 
       {/* BG image — full bleed */}
       <img
-        src="/hero.png"
+        src="/hero.webp"
+        width="1774"
+        height="887"
+        fetchPriority="high"
+        decoding="async"
         alt=""
         aria-hidden="true"
         className={styles.bgImage}

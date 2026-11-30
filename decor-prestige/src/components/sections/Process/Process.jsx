@@ -66,7 +66,7 @@ export default function Process() {
 
       {/* Wrapper obcina dół (stolik), zostawia górę otwartą (gałązki) */}
       <div className={styles.flowerWrap} aria-hidden="true">
-        <img src="/process-flower.png" alt="" className={styles.flower} />
+        <img src="/process-flower.webp" alt="" className={styles.flower} />
       </div>
 
       <div className={styles.inner}>

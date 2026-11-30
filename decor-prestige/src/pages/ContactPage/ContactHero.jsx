@@ -19,7 +19,7 @@ export default function ContactHero() {
     <section className={styles.hero} aria-label="Hero kontakt">
       {/* Pełne zdjęcie jako tło */}
       <img
-        src="/hero_kontakt.png"
+        src="/hero_kontakt.webp"
         alt=""
         className={styles.heroBg}
         loading="eager"
