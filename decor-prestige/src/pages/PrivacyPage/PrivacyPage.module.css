@@ -1,0 +1,39 @@
+.content {
+  max-width: 780px;
+  padding: clamp(2.5rem, 6vw, 5rem) 0 clamp(3rem, 7vw, 6rem);
+  color: var(--color-text);
+  font-family: var(--font-body);
+  line-height: 1.8;
+}
+
+.content h2 {
+  font-family: var(--font-heading);
+  font-size: clamp(1.4rem, 2.4vw, 1.8rem);
+  font-weight: 400;
+  margin: 2.5rem 0 0.75rem;
+}
+
+.content p,
+.content li {
+  color: var(--color-text-muted);
+  font-size: 0.98rem;
+}
+
+.content ul {
+  padding-left: 1.2rem;
+  margin: 0.5rem 0 1rem;
+}
+
+.content li {
+  margin-bottom: 0.4rem;
+}
+
+.content a {
+  color: var(--color-accent-dark);
+}
+
+.updated {
+  font-size: 0.85rem;
+  color: var(--color-text-light);
+  margin-top: 3rem;
+}

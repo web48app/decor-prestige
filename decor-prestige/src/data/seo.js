@@ -20,6 +20,11 @@ export const pages = {
     description:
       'Zobacz nasze realizacje: zasłony i firany wave, rolety rzymskie, karnisze łukowe i dekoracje okien na poddaszu. Zdjęcia z montaży DECOR-PRESTIGE.',
   },
+  '/polityka-prywatnosci': {
+    title: 'Polityka prywatności | DECOR-PRESTIGE',
+    description:
+      'Polityka prywatności strony DECOR-PRESTIGE: administrator danych, cel i zakres przetwarzania danych z formularza kontaktowego, Twoje prawa, pliki cookies.',
+  },
   '/kontakt': {
     title: 'Kontakt – salon DECOR-PRESTIGE, Tarnów, ul. Brama Pilzneńska 5',
     description:

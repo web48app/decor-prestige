@@ -140,6 +140,11 @@ export default function ContactForm() {
 
             {error && <p className={styles.formError} role="alert">{error}</p>}
 
+            <p className={styles.formNote}>
+              Wysyłając formularz, przekazujesz nam swoje dane w celu odpowiedzi na zapytanie.
+              Szczegóły w <a href="/polityka-prywatnosci">polityce prywatności</a>.
+            </p>
+
             <button type="submit" className={styles.formBtn} disabled={sending}>
               {sending ? 'Wysyłanie…' : 'Wyślij wiadomość →'}
             </button>

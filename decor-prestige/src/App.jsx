@@ -37,6 +37,9 @@ import ProductsPage from './pages/ProductsPage/ProductsPage';
 /* ---- Strona realizacji ---- */
 import RealizacjePage from './pages/RealizacjePage/RealizacjePage';
 
+/* ---- Polityka prywatności ---- */
+import PrivacyPage from './pages/PrivacyPage/PrivacyPage';
+
 /* ---- Strona 404 ---- */
 import NotFoundPage from './pages/NotFoundPage/NotFoundPage';
 
@@ -90,6 +93,7 @@ export default function App() {
         <Route path="/kontakt"    element={<ContactPage />} />
         <Route path="/produkty"   element={<ProductsPage />} />
         <Route path="/realizacje" element={<RealizacjePage />} />
+        <Route path="/polityka-prywatnosci" element={<PrivacyPage />} />
         <Route path="*"           element={<NotFoundPage />} />
       </Routes>
       <ScrollToTop />

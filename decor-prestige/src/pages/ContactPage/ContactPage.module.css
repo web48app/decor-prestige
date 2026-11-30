@@ -742,3 +742,14 @@ a.contactValue:hover {
   color: #a0463c;
   margin: 0 0 var(--space-4);
 }
+
+.formNote {
+  font-size: 0.8rem;
+  line-height: 1.6;
+  color: var(--color-text-light);
+  margin: 0 0 var(--space-4);
+}
+
+.formNote a {
+  color: var(--color-accent-dark);
+}

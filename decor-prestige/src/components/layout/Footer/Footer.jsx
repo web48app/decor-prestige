@@ -151,7 +151,7 @@ export default function Footer() {
         <div className={styles.barInner}>
           <span>© {year} {site.name}. Wszelkie prawa zastrzeżone.</span>
           <div className={styles.barRight}>
-            <a href="#" className={styles.barLink}>Polityka prywatności</a>
+            <a href="/polityka-prywatnosci" className={styles.barLink}>Polityka prywatności</a>
             <span className={styles.barSep} aria-hidden="true">|</span>
             <span>Projekt i realizacja: <span className={styles.barBrand}>WEB48</span></span>
           </div>
